@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img alt="TailwindCSS" src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+</div>
 
-## Getting Started
+<div align="center">
+  <h1 align="center">FII Manager Dashboard 📊</h1>
+  <p align="center">
+    O frontend moderno e visualmente agradável do projeto FII Manager, perfeito para a gestão e acompanhamento dos seus Fundos de Investimentos Imobiliários!
+  </p>
+</div>
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🔮 Sobre o Projeto
+Essa interface interativa, amigável e dinâmica foi construída visando dar controle total e visão estratégica ao investidor, consumindo os dados diretamente da **FII Manager API**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🔥 Principais Features
+- **Painel Interativo:** Acompanhe cotações de fundos, variações e rentabilidade.
+- **Gráficos e Análises:** Utiliza a biblioteca Recharts e animações fluidas com Framer Motion.
+- **Design Responsivo:** Uma experiência focada tanto no mobile quanto no desktop.
+- **Ícones Atuais:** Componentes ricos que utilizam o ecossistema do `lucide-react`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tecnologias e Ferramentas
+- **Next.js (v16+):** O framework React para produção. Roteamento baseado em server-side nativo.
+- **React (v19):** Construindo componentes reativos.
+- **Tailwind CSS:** Rapidez e modernidade para a estilização via utilitários CSS.
+- **Recharts & Framer Motion:** Proporcionando dados analíticos interativos e animados.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Como Visualizar
+Este projeto utiliza a estrutura do *create-next-app* e o gerenciador de dependências nativo (NPM).
 
-## Learn More
+1. Execute a instalação de dependências:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. Crie ou configure as variáveis caso possua o arquivo `.env.local`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Inicie o modo desenvolvedor e acompanhe as atualizações de páginas em *hot-reload*:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. Acesse a aplicação no seu navegador padrão: `http://localhost:3000`.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Feito com dedicação 🚀.
